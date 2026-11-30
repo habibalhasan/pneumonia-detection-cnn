@@ -1,0 +1,22 @@
+{
+    "image_height": 224,
+    "image_width": 224,
+    "channels": 1,
+    "color_mode": "grayscale",
+    "resize_method": "bilinear_with_padding",
+    "antialias": true,
+    "normalization_range": [
+        0,
+        1
+    ],
+    "batch_size": 32,
+    "random_seed": 42,
+    "training_images": 3789,
+    "validation_images": 964,
+    "testing_images": 624,
+    "tensorflow_version": "2.21.0",
+    "class_mapping": {
+        "NORMAL": 0,
+        "PNEUMONIA": 1
+    }
+}

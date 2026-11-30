@@ -1,0 +1,40 @@
+{
+    "model_name": "Model_4_Improved_CNN",
+    "input_shape": [
+        224,
+        224,
+        1
+    ],
+    "convolution_filters": [
+        32,
+        64,
+        128,
+        256
+    ],
+    "convolution_blocks": 4,
+    "kernel_size": [
+        3,
+        3
+    ],
+    "pool_size": [
+        2,
+        2
+    ],
+    "batch_normalization": true,
+    "l2_regularization": 0.0001,
+    "dense_units": 128,
+    "dropout": 0.5,
+    "augmentation": true,
+    "class_weighting": true,
+    "class_weights": {
+        "0": 1.7606877323420074,
+        "1": 0.6983044600073719
+    },
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "Binary Cross-Entropy",
+    "batch_size": 32,
+    "maximum_epochs": 50,
+    "random_seed": 42,
+    "total_parameters": 422305
+}

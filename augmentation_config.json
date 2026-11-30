@@ -1,0 +1,17 @@
+{
+    "random_rotation_factor": 0.02,
+    "rotation_degrees": 7.2,
+    "random_zoom_factor": 0.05,
+    "random_translation_factor": 0.03,
+    "random_contrast_factor": 0.1,
+    "horizontal_flip": false,
+    "vertical_flip": false,
+    "fill_mode": "constant",
+    "fill_value": 0.0,
+    "pixel_range": [
+        0,
+        1
+    ],
+    "random_seed": 42,
+    "application": "model_integrated_training_only"
+}

@@ -1,0 +1,18 @@
+{
+    "method": "balanced_class_weight",
+    "calculation_source": "final_training_dataset",
+    "total_training_images": 3789,
+    "normal_images": 1076,
+    "pneumonia_images": 2713,
+    "imbalance_ratio": 2.5213754646840147,
+    "class_weights": {
+        "0": 1.7606877323420074,
+        "1": 0.6983044600073719
+    },
+    "class_mapping": {
+        "NORMAL": 0,
+        "PNEUMONIA": 1
+    },
+    "validation_weighting": false,
+    "test_weighting": false
+}

@@ -1,0 +1,32 @@
+{
+    "model_name": "Model_1_Basic_CNN",
+    "input_shape": [
+        224,
+        224,
+        1
+    ],
+    "convolution_filters": [
+        32,
+        64,
+        128
+    ],
+    "kernel_size": [
+        3,
+        3
+    ],
+    "pool_size": [
+        2,
+        2
+    ],
+    "dense_neurons": 128,
+    "dropout_rate": 0.5,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "Binary Cross-Entropy",
+    "batch_size": 32,
+    "maximum_epochs": 50,
+    "random_seed": 42,
+    "augmentation": false,
+    "class_weighting": false,
+    "total_parameters": 109313
+}
